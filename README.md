@@ -4,7 +4,6 @@
 
 <br />
 
-<img src="https://raw.githubusercontent.com/umair-sqa/umair-sqa/main/assets/avatar.jpg" alt="Umair Haider avatar" width="160" />
 
 # Umair Haider
 

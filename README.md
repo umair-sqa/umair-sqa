@@ -1,163 +1,70 @@
-# Hi there, I'm Umair Haider 👋
+# Hi, I'm Umair Haider
 
-### Software Development Engineer in Test (SDET) | QA Automation Engineer | AI-Assisted Quality Engineering
+### Senior QA Automation Engineer · SDET · AI-Assisted Quality Engineering
 
-I help companies deliver high-quality software faster through **test automation**, **API testing**, **CI/CD integration**, and **AI-assisted QA workflows**.
+I build **reliable software quality systems**: from exploratory and manual testing to maintainable automation frameworks, API validation, CI/CD quality gates, and AI-assisted engineering workflows.
 
-With **5+ years of experience** in Quality Assurance and Test Automation, I have worked across web applications, APIs, and automation frameworks, helping teams improve testing efficiency, reduce manual effort, and increase release confidence.
-
----
-
-## 🚀 What I Do
-
-### Test Automation
-
-* Build scalable automation frameworks from scratch
-* Migrate manual test cases to automated test suites
-* End-to-End (E2E) testing
-* Cross-browser testing
-* Regression and smoke automation
-
-### API Testing
-
-* REST API validation
-* API automation using PactumJS and Postman
-* Contract and integration testing
-* Data-driven API testing
-
-### CI/CD & DevOps
-
-* Jenkins pipeline integration
-* GitHub Actions workflows
-* Automated test execution
-* Quality gates and reporting
-
-### AI-Assisted Quality Engineering
-
-* Build custom AI agents for QA and automation workflows
-* AI-powered test case generation
-* Requirement analysis using AI
-* AI-assisted bug investigation
-* Prompt engineering for testing and development
-* AI-assisted Playwright automation development
-* Jira AI workflow integration
+I have **5+ years of experience** helping teams ship web, mobile, and API products with greater confidence. My focus is not simply writing test scripts; it is designing practical quality engineering solutions that fit the product, the team, and the delivery pipeline.
 
 ---
 
-## 🤖 AI Experience
+## What I Work On
 
-I actively leverage AI technologies to improve testing efficiency and software quality.
+| Area | Focus |
+| --- | --- |
+| **Web & Mobile Automation** | Playwright, Cypress, Appium, Selenium WebDriver |
+| **API & Integration Testing** | PactumJS, Postman, REST API validation, contract and integration testing |
+| **Test Strategy** | Risk-based testing, exploratory testing, regression, smoke, and end-to-end coverage |
+| **Framework Engineering** | TypeScript, JavaScript, reusable fixtures, Page Object Model, maintainable test architecture |
+| **CI/CD & DevOps** | Jenkins, GitHub Actions, pipeline execution, quality gates, and reporting |
+| **AI-Assisted Engineering** | AI agents, MCP-based workflows, requirement analysis, test design, and engineering productivity |
 
-### Tools
+## Engineering Principles
 
-* ChatGPT
-* Claude
-* GitHub Copilot
-* Jira AI Integrations
-* Custom AI Agents
+- **Quality starts with understanding.** Clarify requirements, acceptance criteria, risks, and expected outcomes before automating.
+- **Automate for maintainability.** Prefer reusable architecture, stable selectors, deterministic test data, and explicit synchronization.
+- **Test at the right layer.** Balance UI, API, integration, and lower-level checks instead of pushing every assertion through the UI.
+- **Make quality visible.** Connect test execution, actionable reporting, and quality signals to the delivery workflow.
+- **Use AI with engineering discipline.** Treat generated tests and analysis as work to review, validate, and improve—not as unquestioned output.
 
-### Practical Applications
+## Selected Work & Projects
 
-* Automated test scenario generation
-* Test data creation
-* Requirement analysis
-* Bug investigation and debugging
-* Automation script generation
-* Playwright code assistance
-* Documentation generation
-* QA process optimization
+A few areas represented across my public work:
 
----
+- **[TestForge](https://github.com/umair-sqa/testforge)** — a Playwright starter product focused on a reusable automation foundation.
+- **[QA Automation Skills](https://github.com/umair-sqa/qa-automation-skills)** — practical QA and automation knowledge assets.
+- **[Digital Products by ChatGPT](https://github.com/umair-sqa/digital-products-by-chatgpt)** — a structured effort to build and package complete digital products.
+- **[Prompt Books](https://github.com/umair-sqa/prompt-books)** — productized prompt-book work, with a focus on complete application outcomes.
+- **[Orwa Worldbuilding](https://github.com/umair-sqa/orwa-worldbuilding)** — a long-form creative worldbuilding project.
 
-## 🏆 Key Achievements
+See my repositories for additional automation experiments, application projects, and learning work.
 
-* Built and maintained automation frameworks using Playwright, Cypress, PactumJS, and Selenium WebDriver.
-* Designed API automation solutions supporting multiple environments and brands.
-* Integrated automated testing into CI/CD pipelines to improve release reliability.
-* Reduced manual testing effort through automation-first testing strategies.
-* Implemented reusable Page Object Model (POM) architectures for maintainable automation frameworks.
-* Leveraged AI tools and custom agents to accelerate testing, documentation, and automation development.
+## Technology Stack
 
----
+**Testing:** Playwright · Cypress · Appium · Selenium WebDriver · PactumJS · Postman
 
-## 🛠️ Technologies & Tools
+**Languages:** TypeScript · JavaScript · Java · Python · SQL
 
-### Testing & Automation
+**CI/CD & DevOps:** Jenkins · GitHub Actions · Git · Bash
 
-* Playwright
-* Cypress
-* PactumJS
-* Selenium WebDriver
-* Postman
-* Jest
+**AI & Engineering Tools:** Claude Code · GitHub Copilot · ChatGPT · MCP servers · AI-assisted development workflows
 
-### Programming Languages
+**Ways of working:** Jira · exploratory testing · risk-based testing · test planning · defect investigation · technical documentation
 
-* JavaScript
-* TypeScript
-* Java
-* Python
+## Current Learning & Interests
 
-### AI & Productivity
+- Advanced Playwright architecture and scalable test infrastructure
+- DevOps practices and CI/CD design
+- AI agents and MCP-enabled engineering workflows
+- Full-stack application development and product engineering
+- Building a team of hybrid automation engineers who understand both software quality and the systems behind delivery
 
-* ChatGPT
-* Claude
-* GitHub Copilot
-* Custom AI Agents
-* Prompt Engineering
+## Let's Connect
 
-### CI/CD & DevOps
-
-* Jenkins
-* GitHub Actions
-* GitLab CI/CD
-
-### Version Control
-
-* Git
-* GitHub
-* GitLab
-* Bitbucket
-
-### Project Management
-
-* Jira
-* Trello
-* Asana
+- **LinkedIn:** [linkedin.com/in/umairqa](https://www.linkedin.com/in/umairqa/)
+- **Upwork:** [upwork.com/freelancers/umairqa](https://upwork.com/freelancers/umairqa)
+- **Blog:** [umairqa.medium.com](https://umairqa.medium.com/)
 
 ---
 
-## 🎯 How I Can Help
-
-✔ Build automation frameworks from scratch
-✔ Convert manual test cases into automated test suites
-✔ Create API automation frameworks
-✔ Integrate automated testing into CI/CD pipelines
-✔ Improve QA processes and testing strategies
-✔ Implement AI-assisted testing workflows
-✔ Reduce regression testing effort and execution time
-✔ Improve software quality and release confidence
-
----
-
-## 🌱 Currently Learning
-
-* Advanced Playwright Framework Design
-* AI Agents for Software Testing
-* Node.js Backend Development
-* Security Testing & Bug Bounty Hunting
-* Cloud & DevOps Practices
-
----
-
-## 📫 Connect With Me
-
-* LinkedIn: https://www.linkedin.com/in/umairqa/
-* Upwork: https://upwork.com/freelancers/umairqa
-* Blog: https://umairqa.medium.com/
-
----
-
-### 🚀 Building the Future of Quality Engineering with Automation, AI, and Continuous Delivery
-
-Feel free to explore my repositories, projects, and contributions. I'm always interested in collaborating on challenging QA, automation, and AI-powered testing initiatives.
+*Building better software through thoughtful testing, reliable automation, and continuous improvement.*

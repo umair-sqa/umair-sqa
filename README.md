@@ -86,14 +86,7 @@ I approach quality from a broader engineering perspective: understanding require
 | [**Gears UP POS**](https://github.com/umair-sqa/gears-up) | Full-Stack Development | Next.js, TypeScript, Prisma and PostgreSQL application |
 | [**Premium Browser Collection**](https://github.com/umair-sqa/premium-browser-collection) | Product Engineering | Browser extension/theme monorepo and build workflows |
 
-## GitHub at a Glance
 
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=umair-sqa&show_icons=true&hide_border=true&rank_icon=github&theme=transparent&include_all_commits=true" alt="GitHub profile statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=umair-sqa&layout=compact&hide_border=true&theme=transparent&langs_count=8" alt="Most used programming languages" />
-  <br />
-  <img src="https://streak-stats.demolab.com?user=umair-sqa&hide_border=true&theme=transparent" alt="GitHub contribution streak" width="70%" />
-</div>
 
 ## How I Work
 

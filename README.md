@@ -1,21 +1,20 @@
-<div align="center">
-
 <img src="https://raw.githubusercontent.com/umair-sqa/umair-sqa/main/assets/profile-banner.svg" alt="Umair Haider — Quality Engineering and Software Delivery" width="100%" />
 
-<br />
-
-
-# Umair Haider
-
-### Senior QA Automation Engineer · SDET · Software Development & Cloud
-
-**I build quality into software — from requirements and automation to application delivery.**
-
-[![GitHub](https://img.shields.io/badge/GitHub-umair--sqa-181717?style=for-the-badge&logo=github)](https://github.com/umair-sqa)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/umairqa/)
-[![Medium](https://img.shields.io/badge/Medium-Articles-000000?style=for-the-badge&logo=medium)](https://umairqa.medium.com/)
-
-</div>
+<table>
+  <tr>
+    <td width="30%" valign="middle">
+      <h1>Umair Haider</h1>
+    </td>
+    <td width="70%" valign="middle">
+      <h3>Senior QA Automation Engineer · SDET · Software Development & Cloud</h3>
+      <strong>I build quality into software — from requirements and automation to application delivery.</strong>
+      <br /><br />
+      <a href="https://github.com/umair-sqa"><img src="https://img.shields.io/badge/GitHub-umair--sqa-181717?style=for-the-badge&logo=github" alt="GitHub" /></a>
+      <a href="https://www.linkedin.com/in/umairqa/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" /></a>
+      <a href="https://umairqa.medium.com/"><img src="https://img.shields.io/badge/Medium-Articles-000000?style=for-the-badge&logo=medium" alt="Medium" /></a>
+    </td>
+  </tr>
+</table>
 
 ---
 

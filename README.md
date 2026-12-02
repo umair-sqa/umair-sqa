@@ -16,6 +16,7 @@
       <br /><br />
       <a href="https://github.com/umair-sqa"><img src="https://img.shields.io/badge/GitHub-umair--sqa-181717?style=for-the-badge&logo=github" alt="GitHub" /></a>
       <a href="https://www.linkedin.com/in/umairqa/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" /></a>
+      <a href="https://www.toptal.com/developers/resume/umair-haider1#nOzOVb"><img src="https://img.shields.io/badge/Toptal-Top%203%25%20Talent-1769FF?style=for-the-badge&logo=toptal&logoColor=white" alt="Toptal Top 3% Talent — Vetted by Toptal" /></a>
       <a href="https://umairqa.medium.com/"><img src="https://img.shields.io/badge/Medium-Articles-000000?style=for-the-badge&logo=medium" alt="Medium" /></a>
     </td>
   </tr>

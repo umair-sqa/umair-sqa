@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/umair-sqa/umair-sqa/main/assets/avatar.jpg" width="180" alt="Umair Haider - QA Automation Engineer avatar" />
+</p>
+
 # Hi, I'm Umair Haider
 
 ### Senior QA Automation Engineer · SDET · Software Development & Cloud

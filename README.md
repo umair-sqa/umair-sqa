@@ -1,65 +1,66 @@
 # Hi, I'm Umair Haider
 
-### Senior QA Automation Engineer · SDET · AI-Assisted Quality Engineering
+### Senior QA Automation Engineer · SDET · Software Development & Cloud
 
-I build **reliable software quality systems**: from exploratory and manual testing to maintainable automation frameworks, API validation, CI/CD quality gates, and AI-assisted engineering workflows.
+I’m a **QA Automation Engineer with a software engineering mindset**. I design automation frameworks, validate APIs and integrations, contribute to application development, and build an understanding of the infrastructure and CI/CD systems that deliver software.
 
-I have **5+ years of experience** helping teams ship web, mobile, and API products with greater confidence. My focus is not simply writing test scripts; it is designing practical quality engineering solutions that fit the product, the team, and the delivery pipeline.
+With **5+ years of experience in Quality Assurance and Test Automation**, I work across web, mobile, and API products. My goal is to grow into a hybrid engineer who can understand a product end to end: **requirements → development → testing → delivery → infrastructure**.
 
 ---
 
-## What I Work On
+## My Engineering Focus
 
-| Area | Focus |
+| Discipline | What I work on |
 | --- | --- |
-| **Web & Mobile Automation** | Playwright, Cypress, Appium, Selenium WebDriver |
-| **API & Integration Testing** | PactumJS, Postman, REST API validation, contract and integration testing |
-| **Test Strategy** | Risk-based testing, exploratory testing, regression, smoke, and end-to-end coverage |
-| **Framework Engineering** | TypeScript, JavaScript, reusable fixtures, Page Object Model, maintainable test architecture |
-| **CI/CD & DevOps** | Jenkins, GitHub Actions, pipeline execution, quality gates, and reporting |
-| **AI-Assisted Engineering** | AI agents, MCP-based workflows, requirement analysis, test design, and engineering productivity |
+| **Quality Engineering** | Test strategy, exploratory testing, risk-based coverage, regression, smoke, and E2E testing |
+| **Test Automation** | Playwright, Cypress, Appium, Selenium, TypeScript, reusable fixtures, and maintainable frameworks |
+| **API & Integration** | REST API automation, PactumJS, Postman, contract validation, and integration testing |
+| **Software Development** | JavaScript/TypeScript, Node.js, Next.js, backend fundamentals, databases, and full-stack application projects |
+| **Cloud & DevOps** | CI/CD pipelines, Jenkins, GitHub Actions, Docker, Bash, and infrastructure-as-code fundamentals with Terraform |
+| **AI-Assisted Engineering** | AI agents, MCP workflows, requirement analysis, test design, automation development, and engineering productivity |
 
-## Engineering Principles
+## How I Approach Engineering
 
-- **Quality starts with understanding.** Clarify requirements, acceptance criteria, risks, and expected outcomes before automating.
-- **Automate for maintainability.** Prefer reusable architecture, stable selectors, deterministic test data, and explicit synchronization.
-- **Test at the right layer.** Balance UI, API, integration, and lower-level checks instead of pushing every assertion through the UI.
-- **Make quality visible.** Connect test execution, actionable reporting, and quality signals to the delivery workflow.
-- **Use AI with engineering discipline.** Treat generated tests and analysis as work to review, validate, and improve—not as unquestioned output.
+- **Understand before building:** clarify requirements, acceptance criteria, dependencies, and risks.
+- **Build for maintainability:** use clean architecture, reusable components, stable selectors, and explicit synchronization.
+- **Validate at every layer:** combine UI, API, integration, and data-level checks.
+- **Think beyond the test:** understand the application, its backend, deployment pipeline, and operating environment.
+- **Use AI responsibly:** review and validate generated code, tests, and analysis before relying on them.
 
-## Selected Work & Projects
+## Featured Projects
 
-A few areas represented across my public work:
+These repositories represent the areas I want my work to communicate: quality engineering first, supported by development and delivery skills.
 
-- **[TestForge](https://github.com/umair-sqa/testforge)** — a Playwright starter product focused on a reusable automation foundation.
-- **[QA Automation Skills](https://github.com/umair-sqa/qa-automation-skills)** — practical QA and automation knowledge assets.
-- **[Digital Products by ChatGPT](https://github.com/umair-sqa/digital-products-by-chatgpt)** — a structured effort to build and package complete digital products.
-- **[Prompt Books](https://github.com/umair-sqa/prompt-books)** — productized prompt-book work, with a focus on complete application outcomes.
-- **[Orwa Worldbuilding](https://github.com/umair-sqa/orwa-worldbuilding)** — a long-form creative worldbuilding project.
+- **[QA Automation Skills](https://github.com/umair-sqa/qa-automation-skills)** — practical workflows and skills for modern QA and AI-assisted automation.
+- **[TestForge](https://github.com/umair-sqa/testforge)** — a TypeScript and Playwright starter with UI/API examples, fixtures, CI configuration, Docker, and documentation.
+- **[Playwright Selectors](https://github.com/umair-sqa/playwright-selectors)** — focused work around locator and selector strategies for browser automation.
+- **[Cypress API](https://github.com/umair-sqa/cypress-api)** — API testing and automation practice using Cypress.
+- **[Gears UP POS](https://github.com/umair-sqa/gears-up)** — a full-stack POS and inventory application built with Next.js, TypeScript, Prisma, and PostgreSQL.
+- **[Premium Browser Collection](https://github.com/umair-sqa/premium-browser-collection)** — a product-focused browser extension and theme monorepo with validation and build workflows.
 
-See my repositories for additional automation experiments, application projects, and learning work.
+## Technology
 
-## Technology Stack
+**Quality & Testing:** Playwright · Cypress · Appium · Selenium WebDriver · PactumJS · Postman
 
-**Testing:** Playwright · Cypress · Appium · Selenium WebDriver · PactumJS · Postman
+**Development:** TypeScript · JavaScript · Node.js · Next.js · Java · Python · SQL
 
-**Languages:** TypeScript · JavaScript · Java · Python · SQL
+**Cloud & Delivery:** Docker · Jenkins · GitHub Actions · Terraform · Git · Bash
 
-**CI/CD & DevOps:** Jenkins · GitHub Actions · Git · Bash
+**Data & Backend:** PostgreSQL · SQLite · Prisma · REST APIs
 
-**AI & Engineering Tools:** Claude Code · GitHub Copilot · ChatGPT · MCP servers · AI-assisted development workflows
+**AI Engineering:** Claude Code · GitHub Copilot · ChatGPT · MCP servers · AI-assisted development workflows
 
-**Ways of working:** Jira · exploratory testing · risk-based testing · test planning · defect investigation · technical documentation
+## What I'm Building Toward
 
-## Current Learning & Interests
+I’m continuously strengthening the skills that connect quality engineering with software delivery:
 
-- Advanced Playwright architecture and scalable test infrastructure
-- DevOps practices and CI/CD design
-- AI agents and MCP-enabled engineering workflows
-- Full-stack application development and product engineering
-- Building a team of hybrid automation engineers who understand both software quality and the systems behind delivery
+- Designing scalable, reliable automation platforms.
+- Building and understanding complete web applications, not only their tests.
+- Improving CI/CD, containerisation, and infrastructure-as-code practices.
+- Developing cloud and DevOps knowledge alongside hands-on QA experience.
+- Helping shape a team of **hybrid automation engineers** who can test, build, debug, and understand delivery systems.
 
-## Let's Connect
+## Connect
 
 - **LinkedIn:** [linkedin.com/in/umairqa](https://www.linkedin.com/in/umairqa/)
 - **Upwork:** [upwork.com/freelancers/umairqa](https://upwork.com/freelancers/umairqa)
@@ -67,4 +68,4 @@ See my repositories for additional automation experiments, application projects,
 
 ---
 
-*Building better software through thoughtful testing, reliable automation, and continuous improvement.*
+*Quality-minded engineering across testing, development, and delivery.*

@@ -4,6 +4,11 @@
   <tr>
     <td width="30%" valign="middle">
       <h1>Umair Haider</h1>
+      <p>
+        <a href="mailto:umaircheema0210@gmail.com">umaircheema0210@gmail.com</a><br />
+        <a href="tel:+923267469848">+92 326 7469848</a><br />
+        Sargodha, Pakistan
+      </p>
     </td>
     <td width="70%" valign="middle">
       <h3>Senior QA Automation Engineer · SDET · Software Development & Cloud</h3>
